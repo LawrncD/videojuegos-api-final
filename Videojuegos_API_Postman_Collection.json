@@ -1,0 +1,450 @@
+{
+	"info": {
+		"_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+		"name": "Videojuegos API - Proyecto Final",
+		"description": "Colección completa de endpoints para la API RESTful de Videojuegos desarrollada con Spring Boot.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Desarrolladoras",
+			"item": [
+				{
+					"name": "1. Crear Desarrolladora - Nintendo",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nombre\": \"Nintendo\",\n    \"sitioWeb\": \"https://www.nintendo.com\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/desarrolladoras",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "desarrolladoras"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "2. Crear Desarrolladora - Electronic Arts",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nombre\": \"Electronic Arts\",\n    \"sitioWeb\": \"https://www.ea.com\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/desarrolladoras",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "desarrolladoras"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "3. Crear Desarrolladora - LucasArts",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nombre\": \"LucasArts\",\n    \"sitioWeb\": \"https://www.lucasarts.com\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/desarrolladoras",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "desarrolladoras"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "4. Listar Todas las Desarrolladoras",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/desarrolladoras",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "desarrolladoras"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Videojuegos",
+			"item": [
+				{
+					"name": "1. Crear Videojuego - Zelda (ACCION)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"titulo\": \"The Legend of Zelda: Tears of the Kingdom\",\n    \"precio\": 59.99,\n    \"codigoRegistro\": \"VJ-001\",\n    \"genero\": \"ACCION\",\n    \"desarrolladora\": {\n        \"id\": 1\n    }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "2. Crear Videojuego - FIFA (DEPORTES)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"titulo\": \"FIFA 25\",\n    \"precio\": 49.99,\n    \"codigoRegistro\": \"VJ-002\",\n    \"genero\": \"DEPORTES\",\n    \"desarrolladora\": {\n        \"id\": 2\n    }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "3. Crear Videojuego - Star Wars (RPG)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"titulo\": \"Star Wars: Knights of the Old Republic\",\n    \"precio\": 29.99,\n    \"codigoRegistro\": \"VJ-003\",\n    \"genero\": \"RPG\",\n    \"desarrolladora\": {\n        \"id\": 3\n    }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "4. Crear Videojuego - Mario (ACCION)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"titulo\": \"Super Mario Odyssey\",\n    \"precio\": 54.99,\n    \"codigoRegistro\": \"VJ-004\",\n    \"genero\": \"ACCION\",\n    \"desarrolladora\": {\n        \"id\": 1\n    }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "5. Crear Videojuego - Command & Conquer (ESTRATEGIA)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"titulo\": \"Command and Conquer Remastered\",\n    \"precio\": 19.99,\n    \"codigoRegistro\": \"VJ-005\",\n    \"genero\": \"ESTRATEGIA\",\n    \"desarrolladora\": {\n        \"id\": 2\n    }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "6. Crear Videojuego - Pokemon (RPG)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"titulo\": \"Pokemon Legends Arceus\",\n    \"precio\": 59.99,\n    \"codigoRegistro\": \"VJ-006\",\n    \"genero\": \"RPG\",\n    \"desarrolladora\": {\n        \"id\": 1\n    }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "7. Listar Todos los Videojuegos",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "8. Obtener Videojuego por ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos/1",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos", "1"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "9. Actualizar Videojuego (PUT)",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"titulo\": \"The Legend of Zelda: Breath of the Wild\",\n    \"precio\": 44.99,\n    \"codigoRegistro\": \"VJ-001\",\n    \"genero\": \"ACCION\",\n    \"desarrolladora\": {\n        \"id\": 1\n    }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos/1",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos", "1"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "10. Buscar por Título",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos/buscar?titulo=zelda",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos", "buscar"],
+							"query": [
+								{
+									"key": "titulo",
+									"value": "zelda"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "11. Buscar por Rango de Precio",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos/rango-precio?min=20&max=55",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos", "rango-precio"],
+							"query": [
+								{
+									"key": "min",
+									"value": "20"
+								},
+								{
+									"key": "max",
+									"value": "55"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "12. Aplicar Descuento (PATCH)",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos/1/descuento?porcentaje=15",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos", "1", "descuento"],
+							"query": [
+								{
+									"key": "porcentaje",
+									"value": "15"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "13. Eliminar Videojuego",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos/5",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos", "5"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "14. Error - Videojuego no encontrado (404)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos/999",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos", "999"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "15. Error - Precio negativo (400)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"titulo\": \"Juego Invalido\",\n    \"precio\": -10,\n    \"codigoRegistro\": \"VJ-ERR\",\n    \"genero\": \"ACCION\",\n    \"desarrolladora\": {\n        \"id\": 1\n    }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "16. Error - Desarrolladora inexistente (404)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"titulo\": \"Juego Sin Dev\",\n    \"precio\": 30.00,\n    \"codigoRegistro\": \"VJ-ERR2\",\n    \"genero\": \"RPG\",\n    \"desarrolladora\": {\n        \"id\": 999\n    }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/videojuegos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "videojuegos"]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
